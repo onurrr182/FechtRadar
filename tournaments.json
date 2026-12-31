@@ -23,12 +23,12 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35625"
     },
     {
-        "name": "2027 Championship of Nordrhein Westfalen",
-        "city": "Hagen",
+        "name": "2027 Championships of Baden-Nord - Württemberg",
+        "city": "Heidelberg",
         "country": "GER",
-        "venue": "Karl Adam Halle",
-        "lat": 51.35829,
-        "lng": 7.4733,
+        "venue": "Sportzentrum Erlenweg",
+        "lat": 49.40936,
+        "lng": 8.69472,
         "date": "Dec 19",
         "year": "2026",
         "weapon": [
@@ -39,10 +39,11 @@
             "Women"
         ],
         "ageGroup": [
-            "U17"
+            "U15",
+            "Seniors"
         ],
-        "exactAddress": "Vossacker 19, 58089 Hagen Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35285"
+        "exactAddress": "Erlenweg 24, 69126 Heidelberg Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35354"
     },
     {
         "name": "NRW-Qu U11, U15, U17, Senioren 27 Ruhr-Volme-Epee-Cup",
@@ -68,29 +69,6 @@
         ],
         "exactAddress": "Vossacker 19, 58089 Hagen Timezone of venue Europe",
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35277"
-    },
-    {
-        "name": "2027 Championships of Baden-Nord - Württemberg",
-        "city": "Heidelberg",
-        "country": "GER",
-        "venue": "Sportzentrum Erlenweg",
-        "lat": 49.40936,
-        "lng": 8.69472,
-        "date": "Dec 19",
-        "year": "2026",
-        "weapon": [
-            "Epee"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U15",
-            "Seniors"
-        ],
-        "exactAddress": "Erlenweg 24, 69126 Heidelberg Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35354"
     },
     {
         "name": "DFB Qualifikationsturnier 2 International Dresdner Elbe-Nisa Cup 2026",
@@ -139,6 +117,28 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/34905"
     },
     {
+        "name": "2027 Championship of Nordrhein Westfalen",
+        "city": "Hagen",
+        "country": "GER",
+        "venue": "Karl Adam Halle",
+        "lat": 51.35829,
+        "lng": 7.4733,
+        "date": "Dec 19",
+        "year": "2026",
+        "weapon": [
+            "Epee"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U17"
+        ],
+        "exactAddress": "Vossacker 19, 58089 Hagen Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35285"
+    },
+    {
         "name": "Regional Tournament",
         "city": "Heidelberg",
         "country": "GER",
@@ -185,26 +185,28 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/33961"
     },
     {
-        "name": "U15 DFB Qualifikationsturnier Van der Valk Cup Moers",
-        "city": "Moers",
+        "name": "2026 Open Hamburg Championships",
+        "city": "Hamburg",
         "country": "GER",
-        "venue": "Sporthalle des Gymnasium Adolfinum",
-        "lat": 51.45128,
-        "lng": 6.62843,
+        "venue": "Sporthalle der Stadtteilschule Horn",
+        "lat": 53.55017,
+        "lng": 10.00132,
         "date": "Jan 9",
         "year": "2027",
         "weapon": [
-            "Foil"
+            "Epee",
+            "Foil",
+            "Sabre"
         ],
         "gender": [
             "Men",
             "Women"
         ],
         "ageGroup": [
-            "U15"
+            "Seniors"
         ],
-        "exactAddress": "Wilhelm-Schroeder-Straße 4, 47441 Moers Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34794"
+        "exactAddress": "Horner Weg 89, 22111 Hamburg Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35355"
     },
     {
         "name": "2026 Hamburg Youth Team Championships U17",
@@ -231,30 +233,6 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35356"
     },
     {
-        "name": "2026 Open Hamburg Championships",
-        "city": "Hamburg",
-        "country": "GER",
-        "venue": "Sporthalle der Stadtteilschule Horn",
-        "lat": 53.55017,
-        "lng": 10.00132,
-        "date": "Jan 9",
-        "year": "2027",
-        "weapon": [
-            "Epee",
-            "Foil",
-            "Sabre"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "Seniors"
-        ],
-        "exactAddress": "Horner Weg 89, 22111 Hamburg Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35355"
-    },
-    {
         "name": "Challenge Saalfeld",
         "city": "Saalfeld",
         "country": "GER",
@@ -276,6 +254,28 @@
         ],
         "exactAddress": "Grüne Mitte 19, 07318 Saalfeld Timezone of venue Europe",
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/34505"
+    },
+    {
+        "name": "U15 DFB Qualifikationsturnier Van der Valk Cup Moers",
+        "city": "Moers",
+        "country": "GER",
+        "venue": "Sporthalle des Gymnasium Adolfinum",
+        "lat": 51.45128,
+        "lng": 6.62843,
+        "date": "Jan 9",
+        "year": "2027",
+        "weapon": [
+            "Foil"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U15"
+        ],
+        "exactAddress": "Wilhelm-Schroeder-Straße 4, 47441 Moers Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34794"
     },
     {
         "name": "2027 Chemnitz Youth Tournament",
@@ -328,6 +328,126 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/34508"
     },
     {
+        "name": "Herrenflorett U17 Team 2027 Championship of Nordrhein Westfalen",
+        "city": "Kirchlengern",
+        "country": "GER",
+        "venue": "Sporthalle Quernheim",
+        "lat": 52.19835,
+        "lng": 8.644,
+        "date": "Jan 16",
+        "year": "2027",
+        "weapon": [
+            "Foil"
+        ],
+        "gender": [
+            "Men"
+        ],
+        "ageGroup": [
+            "U17"
+        ],
+        "exactAddress": "Alte Quernheimer Str. 40, 32278 Kirchlengern Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35381"
+    },
+    {
+        "name": "2027 XXIX. Winterturnier",
+        "city": "Bad Segeberg",
+        "country": "GER",
+        "venue": "Landesleistungszentrum",
+        "lat": 53.93693,
+        "lng": 10.30448,
+        "date": "Jan 16",
+        "year": "2027",
+        "weapon": [
+            "Epee"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U11",
+            "U13",
+            "U15",
+            "U17",
+            "U20"
+        ],
+        "exactAddress": "Seminarweg 5, 23795 Bad Segeberg Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34781"
+    },
+    {
+        "name": "Hessisches Ranglistenturnier Merck Jugend-Pokal",
+        "city": "Darmstadt",
+        "country": "GER",
+        "venue": "Sporthalle der Georg-Büchner-Schule",
+        "lat": 49.87277,
+        "lng": 8.65118,
+        "date": "Jan 16",
+        "year": "2027",
+        "weapon": [
+            "Epee"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U9",
+            "U11",
+            "U13",
+            "U15"
+        ],
+        "exactAddress": "Nieder-Ramstädter Str. 120, 64285 Darmstadt Die Sporthalle",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35573"
+    },
+    {
+        "name": "Cup GIG",
+        "city": "Berlin",
+        "country": "GER",
+        "venue": "Fechthalle Sportforum Berlin",
+        "lat": 52.51739,
+        "lng": 13.39513,
+        "date": "Jan 16",
+        "year": "2027",
+        "weapon": [
+            "Foil"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U11",
+            "U13",
+            "U15"
+        ],
+        "exactAddress": "Weißenseer Weg 53, 13053 Berlin Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35400"
+    },
+    {
+        "name": "NRW-Q U13, U17, Senioren Internationales Quernheimer Florettturnier",
+        "city": "Kirchlengern",
+        "country": "GER",
+        "venue": "Sporthalle Quernheim",
+        "lat": 52.19835,
+        "lng": 8.644,
+        "date": "Jan 16",
+        "year": "2027",
+        "weapon": [
+            "Foil"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U13",
+            "U17",
+            "Seniors"
+        ],
+        "exactAddress": "Alte Quernheimer Str. 40, 32278 Kirchlengern Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35376"
+    },
+    {
         "name": "2027 Max Geuter Children Marathon",
         "city": "Groebenzell",
         "country": "GER",
@@ -353,12 +473,37 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35260"
     },
     {
-        "name": "NRW-Q U13, U17, Senioren Internationales Quernheimer Florettturnier",
-        "city": "Kirchlengern",
+        "name": "2027 Open Veterans Championships of Schleswig-Holstein",
+        "city": "Bad Segeberg",
         "country": "GER",
-        "venue": "Sporthalle Quernheim",
-        "lat": 52.19835,
-        "lng": 8.644,
+        "venue": "Landesleistungszentrum",
+        "lat": 53.93693,
+        "lng": 10.30448,
+        "date": "Jan 16",
+        "year": "2027",
+        "weapon": [
+            "Epee",
+            "Foil",
+            "Sabre"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "Seniors",
+            "Veterans"
+        ],
+        "exactAddress": "Seminarweg 5, 23795 Bad Segeberg Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34778"
+    },
+    {
+        "name": "Q-Turnier 2027 Championships of Niedersachsen",
+        "city": "Delmenhorst",
+        "country": "GER",
+        "venue": "Am Wehrhahn",
+        "lat": 53.0481,
+        "lng": 8.62861,
         "date": "Jan 16",
         "year": "2027",
         "weapon": [
@@ -369,12 +514,13 @@
             "Women"
         ],
         "ageGroup": [
+            "U11",
             "U13",
-            "U17",
-            "Seniors"
+            "U15",
+            "U17"
         ],
-        "exactAddress": "Alte Quernheimer Str. 40, 32278 Kirchlengern Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35376"
+        "exactAddress": "Jan 13, 2027, 11:59 PM, 27753 Delmenhorst Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35753"
     },
     {
         "name": "Offenes IBF-Ranglisten Turnier 9 Montfort FloreTT Cup",
@@ -406,13 +552,13 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35160"
     },
     {
-        "name": "Hessisches Ranglistenturnier Merck Jugend-Pokal",
-        "city": "Darmstadt",
+        "name": "2027 Wildmoos Mixed Team Tournament",
+        "city": "Groebenzell",
         "country": "GER",
-        "venue": "Sporthalle der Georg-Büchner-Schule",
-        "lat": 49.87277,
-        "lng": 8.65118,
-        "date": "Jan 16",
+        "venue": "Freizeitzentrum Gröbenzell",
+        "lat": 48.19423,
+        "lng": 11.37091,
+        "date": "Jan 17",
         "year": "2027",
         "weapon": [
             "Epee"
@@ -422,138 +568,12 @@
             "Women"
         ],
         "ageGroup": [
-            "U9",
-            "U11",
-            "U13",
-            "U15"
-        ],
-        "exactAddress": "Nieder-Ramstädter Str. 120, 64285 Darmstadt Die Sporthalle",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35573"
-    },
-    {
-        "name": "Q-Turnier 2027 Championships of Niedersachsen",
-        "city": "Delmenhorst",
-        "country": "GER",
-        "venue": null,
-        "lat": 53.0481,
-        "lng": 8.62861,
-        "date": "Jan 16",
-        "year": "2027",
-        "weapon": [
-            "Epee",
-            "Foil",
-            "Sabre"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U11",
-            "U13",
-            "U15",
             "U17",
             "U20",
             "Seniors"
         ],
-        "exactAddress": "Delmenhorst",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35753"
-    },
-    {
-        "name": "2027 Open Veterans Championships of Schleswig-Holstein",
-        "city": "Bad Segeberg",
-        "country": "GER",
-        "venue": "Landesleistungszentrum",
-        "lat": 53.93693,
-        "lng": 10.30448,
-        "date": "Jan 16",
-        "year": "2027",
-        "weapon": [
-            "Epee",
-            "Foil",
-            "Sabre"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "Seniors",
-            "Veterans"
-        ],
-        "exactAddress": "Seminarweg 5, 23795 Bad Segeberg Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34778"
-    },
-    {
-        "name": "2027 XXIX. Winterturnier",
-        "city": "Bad Segeberg",
-        "country": "GER",
-        "venue": "Landesleistungszentrum",
-        "lat": 53.93693,
-        "lng": 10.30448,
-        "date": "Jan 16",
-        "year": "2027",
-        "weapon": [
-            "Epee"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U11",
-            "U13",
-            "U15",
-            "U17",
-            "U20"
-        ],
-        "exactAddress": "Seminarweg 5, 23795 Bad Segeberg Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34781"
-    },
-    {
-        "name": "Cup GIG",
-        "city": "Berlin",
-        "country": "GER",
-        "venue": "Fechthalle Sportforum Berlin",
-        "lat": 52.51739,
-        "lng": 13.39513,
-        "date": "Jan 16",
-        "year": "2027",
-        "weapon": [
-            "Foil"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U11",
-            "U13",
-            "U15"
-        ],
-        "exactAddress": "Weißenseer Weg 53, 13053 Berlin Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35400"
-    },
-    {
-        "name": "Herrenflorett U17 Team 2027 Championship of Nordrhein Westfalen",
-        "city": "Kirchlengern",
-        "country": "GER",
-        "venue": "Sporthalle Quernheim",
-        "lat": 52.19835,
-        "lng": 8.644,
-        "date": "Jan 16",
-        "year": "2027",
-        "weapon": [
-            "Foil"
-        ],
-        "gender": [
-            "Men"
-        ],
-        "ageGroup": [
-            "U17"
-        ],
-        "exactAddress": "Alte Quernheimer Str. 40, 32278 Kirchlengern Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35381"
+        "exactAddress": "Wildmoosstraße 36, 82194 Gröbenzell Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35259"
     },
     {
         "name": "4 IG Fechten Oberschwaben Cup 2027",
@@ -604,30 +624,6 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35735"
     },
     {
-        "name": "2027 Wildmoos Mixed Team Tournament",
-        "city": "Groebenzell",
-        "country": "GER",
-        "venue": "Freizeitzentrum Gröbenzell",
-        "lat": 48.19423,
-        "lng": 11.37091,
-        "date": "Jan 17",
-        "year": "2027",
-        "weapon": [
-            "Epee"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U17",
-            "U20",
-            "Seniors"
-        ],
-        "exactAddress": "Wildmoosstraße 36, 82194 Gröbenzell Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35259"
-    },
-    {
         "name": "15 Kirchheimer Teck-Pokal",
         "city": "Kirchheim unter Teck",
         "country": "GER",
@@ -654,12 +650,12 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35467"
     },
     {
-        "name": "Epee Cup of Oschatz",
-        "city": "Oschatz",
+        "name": "NRW-Q U15, U20, Senioren 21 Epee Cup of Leverkusen",
+        "city": "Leverkusen",
         "country": "GER",
-        "venue": "Sporthalle Am roten Vorwerk (Achtung neu!!!)",
-        "lat": 51.29796,
-        "lng": 13.10811,
+        "venue": "Kurt-Rieß-Anlage",
+        "lat": 51.03247,
+        "lng": 6.98812,
         "date": "Jan 23",
         "year": "2027",
         "weapon": [
@@ -670,14 +666,58 @@
             "Women"
         ],
         "ageGroup": [
-            "U13",
+            "U11",
             "U15",
-            "U17",
             "U20",
             "Seniors"
         ],
-        "exactAddress": "Jan 22, 2027, 3:00 PM, 04758 Oschatz",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35106"
+        "exactAddress": "Tannenbergstraße 57, 51373 Leverkusen Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35278"
+    },
+    {
+        "name": "Potsdamer Degen-Fest Alter Fritz + Königin Luise",
+        "city": "Potsdam",
+        "country": "GER",
+        "venue": "Fechthalle in der MBS Arena im Sportpark Luftschiffhafen",
+        "lat": 52.40093,
+        "lng": 13.05914,
+        "date": "Jan 23",
+        "year": "2027",
+        "weapon": [
+            "Epee"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "Seniors",
+            "Veterans"
+        ],
+        "exactAddress": "Olympischer Weg 6, 14471 Potsdam Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35041"
+    },
+    {
+        "name": "DFB Qualifikationsturnier QB 2027 International Competition",
+        "city": "Dörnigheim",
+        "country": "GER",
+        "venue": "Maintalhalle",
+        "lat": 50.13342,
+        "lng": 8.83932,
+        "date": "Jan 23",
+        "year": "2027",
+        "weapon": [
+            "Foil"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "Seniors"
+        ],
+        "exactAddress": "Berliner Straße 64, 63477 Maintal Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34801"
     },
     {
         "name": "Ranglistenturnier Säbel des FBSH und des Hamburger Fechtverbandes 25 years anniversary Fechtclub Lütjensee (international open)",
@@ -756,34 +796,12 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35489"
     },
     {
-        "name": "DFB Qualifikationsturnier QB 2027 International Competition",
-        "city": "Dörnigheim",
+        "name": "Epee Cup of Oschatz",
+        "city": "Oschatz",
         "country": "GER",
-        "venue": "Maintalhalle",
-        "lat": 50.13342,
-        "lng": 8.83932,
-        "date": "Jan 23",
-        "year": "2027",
-        "weapon": [
-            "Foil"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "Seniors"
-        ],
-        "exactAddress": "Berliner Straße 64, 63477 Maintal Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34801"
-    },
-    {
-        "name": "NRW-Q U15, U20, Senioren 21 Epee Cup of Leverkusen",
-        "city": "Leverkusen",
-        "country": "GER",
-        "venue": "Kurt-Rieß-Anlage",
-        "lat": 51.03247,
-        "lng": 6.98812,
+        "venue": "Sporthalle Am roten Vorwerk (Achtung neu!!!)",
+        "lat": 51.29796,
+        "lng": 13.10811,
         "date": "Jan 23",
         "year": "2027",
         "weapon": [
@@ -794,64 +812,14 @@
             "Women"
         ],
         "ageGroup": [
-            "U11",
-            "U15",
-            "U20",
-            "Seniors"
-        ],
-        "exactAddress": "Tannenbergstraße 57, 51373 Leverkusen Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35278"
-    },
-    {
-        "name": "Potsdamer Degen-Fest Alter Fritz + Königin Luise",
-        "city": "Potsdam",
-        "country": "GER",
-        "venue": "Fechthalle in der MBS Arena im Sportpark Luftschiffhafen",
-        "lat": 52.40093,
-        "lng": 13.05914,
-        "date": "Jan 23",
-        "year": "2027",
-        "weapon": [
-            "Epee"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "Seniors",
-            "Veterans"
-        ],
-        "exactAddress": "Olympischer Weg 6, 14471 Potsdam Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35041"
-    },
-    {
-        "name": "4. Lütjenseer Florett-Cup 25 years anniversary Fechtclub Lütjensee (international open)",
-        "city": "Trittau",
-        "country": "GER",
-        "venue": "Hahnheide - Schule",
-        "lat": 53.61175,
-        "lng": 10.40439,
-        "date": "Jan 23",
-        "year": "2027",
-        "weapon": [
-            "Foil",
-            "Sabre"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U9",
-            "U11",
             "U13",
             "U15",
             "U17",
+            "U20",
             "Seniors"
         ],
-        "exactAddress": "Im Raum 23, 22946 Trittau Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35410"
+        "exactAddress": "Jan 22, 2027, 3:00 PM, 04758 Oschatz",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35106"
     },
     {
         "name": "BFV-Qualifikationsturnier 30 Luitpold-Cup 2027",
@@ -880,6 +848,34 @@
         ],
         "exactAddress": "Astrid-Lindgren-Str. 3, 81829 München",
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35031"
+    },
+    {
+        "name": "4. Lütjenseer Florett-Cup 25 years anniversary Fechtclub Lütjensee (international open)",
+        "city": "Trittau",
+        "country": "GER",
+        "venue": "Hahnheide - Schule",
+        "lat": 53.61175,
+        "lng": 10.40439,
+        "date": "Jan 23",
+        "year": "2027",
+        "weapon": [
+            "Foil",
+            "Sabre"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U9",
+            "U11",
+            "U13",
+            "U15",
+            "U17",
+            "Seniors"
+        ],
+        "exactAddress": "Im Raum 23, 22946 Trittau Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35410"
     },
     {
         "name": "Florett- und Degenturnier 5 Sibyllen Cup of Kirchheim",
@@ -1056,106 +1052,6 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/34790"
     },
     {
-        "name": "Recklinghäuser Schneeballschlacht",
-        "city": "Recklinghausen",
-        "country": "GER",
-        "venue": null,
-        "lat": 51.61438,
-        "lng": 7.19785,
-        "date": "Jan 30",
-        "year": "2027",
-        "weapon": [
-            "Epee",
-            "Foil",
-            "Sabre"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U9",
-            "U11",
-            "U13"
-        ],
-        "exactAddress": "Recklinghausen",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35384"
-    },
-    {
-        "name": "2027 Hamburg Open Team Championships",
-        "city": "Hamburg",
-        "country": "GER",
-        "venue": "Sporthalle der Stadtteilschule Horn",
-        "lat": 53.55017,
-        "lng": 10.00132,
-        "date": "Jan 30",
-        "year": "2027",
-        "weapon": [
-            "Epee",
-            "Foil",
-            "Sabre"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "Seniors"
-        ],
-        "exactAddress": "Horner Weg 89, 22111 Hamburg Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35358"
-    },
-    {
-        "name": "Dorsch Turnier",
-        "city": "Würzburg",
-        "country": "GER",
-        "venue": "Milly-Marbe-Fries-Weg 1",
-        "lat": 49.77804,
-        "lng": 9.94348,
-        "date": "Jan 30",
-        "year": "2027",
-        "weapon": [
-            "Foil"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U13",
-            "U15",
-            "U17",
-            "U20"
-        ],
-        "exactAddress": "(früher Heiner-Dikreiter-Weg 1), 97074 Würzburg Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35385"
-    },
-    {
-        "name": "2027 Championships of Baden-Nord - Württemberg",
-        "city": "Heidenheim",
-        "country": "GER",
-        "venue": "Landesleistungszentrum Fechten Baden-Württemberg",
-        "lat": 48.67676,
-        "lng": 10.15292,
-        "date": "Jan 30",
-        "year": "2027",
-        "weapon": [
-            "Epee",
-            "Foil"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U15",
-            "U20",
-            "Seniors"
-        ],
-        "exactAddress": "Virchowstraße 28, 89518 Heidenheim Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35361"
-    },
-    {
         "name": "2027 Championships of Hamburg",
         "city": "Hamburg",
         "country": "GER",
@@ -1206,6 +1102,105 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/33760"
     },
     {
+        "name": "Recklinghäuser Schneeballschlacht",
+        "city": "Recklinghausen",
+        "country": "GER",
+        "venue": null,
+        "lat": 51.61438,
+        "lng": 7.19785,
+        "date": "Jan 30",
+        "year": "2027",
+        "weapon": [
+            "Epee",
+            "Foil",
+            "Sabre"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U9",
+            "U11",
+            "U13"
+        ],
+        "exactAddress": "Recklinghausen",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35384"
+    },
+    {
+        "name": "Dorsch Turnier",
+        "city": "Würzburg",
+        "country": "GER",
+        "venue": "Milly-Marbe-Fries-Weg 1",
+        "lat": 49.77804,
+        "lng": 9.94348,
+        "date": "Jan 30",
+        "year": "2027",
+        "weapon": [
+            "Foil"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U13",
+            "U15",
+            "U17",
+            "U20"
+        ],
+        "exactAddress": "(früher Heiner-Dikreiter-Weg 1), 97074 Würzburg Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35385"
+    },
+    {
+        "name": "2027 Hamburg Open Youth Team Championships",
+        "city": "Hamburg",
+        "country": "GER",
+        "venue": "Sporthalle der Stadtteilschule Horn",
+        "lat": 53.55017,
+        "lng": 10.00132,
+        "date": "Jan 30",
+        "year": "2027",
+        "weapon": [
+            "Epee",
+            "Foil",
+            "Sabre"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U20"
+        ],
+        "exactAddress": "Horner Weg 89, 22111 Hamburg Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35359"
+    },
+    {
+        "name": "2027 Hamburg Open Team Championships",
+        "city": "Hamburg",
+        "country": "GER",
+        "venue": "Sporthalle der Stadtteilschule Horn",
+        "lat": 53.55017,
+        "lng": 10.00132,
+        "date": "Jan 30",
+        "year": "2027",
+        "weapon": [
+            "Epee",
+            "Foil",
+            "Sabre"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "Seniors"
+        ],
+        "exactAddress": "Horner Weg 89, 22111 Hamburg Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35358"
+    },
+    {
         "name": "Damenflorett U17 Team 2027 Championship of Nordrhein Westfalen",
         "city": "Recklinghausen",
         "country": "GER",
@@ -1235,28 +1230,29 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35488"
     },
     {
-        "name": "2027 Hamburg Open Youth Team Championships",
-        "city": "Hamburg",
+        "name": "2027 Championships of Baden-Nord - Württemberg",
+        "city": "Heidenheim",
         "country": "GER",
-        "venue": "Sporthalle der Stadtteilschule Horn",
-        "lat": 53.55017,
-        "lng": 10.00132,
+        "venue": "Landesleistungszentrum Fechten Baden-Württemberg",
+        "lat": 48.67676,
+        "lng": 10.15292,
         "date": "Jan 30",
         "year": "2027",
         "weapon": [
             "Epee",
-            "Foil",
-            "Sabre"
+            "Foil"
         ],
         "gender": [
             "Men",
             "Women"
         ],
         "ageGroup": [
-            "U20"
+            "U15",
+            "U20",
+            "Seniors"
         ],
-        "exactAddress": "Horner Weg 89, 22111 Hamburg Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35359"
+        "exactAddress": "Virchowstraße 28, 89518 Heidenheim Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35361"
     },
     {
         "name": "Große Degenrunde Owls Cup",
@@ -1279,54 +1275,6 @@
         ],
         "exactAddress": "Eschenbachs. 85, 67063 Ludwigshafen Timezone of venue Europe",
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/33758"
-    },
-    {
-        "name": "Ranglistenturnier Baden-Württemberg & Bayern 19 International Tournament Hoolgaascht 2027",
-        "city": "Schwäbisch Hall",
-        "country": "GER",
-        "venue": "Hagenbachhalle 1",
-        "lat": 49.11243,
-        "lng": 9.73712,
-        "date": "Feb 6",
-        "year": "2027",
-        "weapon": [
-            "Epee"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U17"
-        ],
-        "exactAddress": "Berliner Straße 16, 74523 Schwäbisch Hall Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35010"
-    },
-    {
-        "name": "Wertungsturnier der norddeutschen Hansepokalserie U9, U11,U13,U15 2027 Türmchenturnier",
-        "city": "Lübeck",
-        "country": "GER",
-        "venue": "Burgfeldhalle",
-        "lat": 53.86644,
-        "lng": 10.68474,
-        "date": "Feb 6",
-        "year": "2027",
-        "weapon": [
-            "Foil"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U9",
-            "U11",
-            "U13",
-            "U15",
-            "U17"
-        ],
-        "exactAddress": "Am Gertrudenkirchhof 2, 23568 Lübeck Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35177"
     },
     {
         "name": "2027 Holstentor-Klinge (Level 7)",
@@ -1377,7 +1325,83 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35426"
     },
     {
-        "name": "2027 Open Championships of Schleswig-Holstein",
+        "name": "Ranglistenturnier Baden-Württemberg & Bayern 19 International Tournament Hoolgaascht 2027",
+        "city": "Schwäbisch Hall",
+        "country": "GER",
+        "venue": "Hagenbachhalle 1",
+        "lat": 49.11243,
+        "lng": 9.73712,
+        "date": "Feb 6",
+        "year": "2027",
+        "weapon": [
+            "Epee"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U17"
+        ],
+        "exactAddress": "Berliner Straße 16, 74523 Schwäbisch Hall Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35010"
+    },
+    {
+        "name": "Wertungsturnier der norddeutschen Hansepokalserie U9, U11,U13,U15 2027 Türmchenturnier",
+        "city": "Lübeck",
+        "country": "GER",
+        "venue": "Burgfeldhalle",
+        "lat": 53.86644,
+        "lng": 10.68474,
+        "date": "Feb 6",
+        "year": "2027",
+        "weapon": [
+            "Foil"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U9",
+            "U11",
+            "U13",
+            "U15",
+            "U17"
+        ],
+        "exactAddress": "Am Gertrudenkirchhof 2, 23568 Lübeck Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35177"
+    },
+    {
+        "name": "Cup Osterburg",
+        "city": "Kraftsdorf",
+        "country": "GER",
+        "venue": null,
+        "lat": 50.87595,
+        "lng": 11.91804,
+        "date": "Feb 13",
+        "year": "2027",
+        "weapon": [
+            "Epee",
+            "Foil"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U9",
+            "U11",
+            "U13",
+            "U15",
+            "U17",
+            "U20"
+        ],
+        "exactAddress": "Kraftsdorf",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35601"
+    },
+    {
+        "name": "2027 Youth Championships of Schleswig-Holstein",
         "city": "Itzehoe",
         "country": "GER",
         "venue": "Sporthalle der Auguste-Viktoria-Schule",
@@ -1395,11 +1419,66 @@
             "Women"
         ],
         "ageGroup": [
-            "U15",
+            "U11",
+            "U13",
             "U17"
         ],
         "exactAddress": "Große Paaschburg 68, 25524 Itzehoe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34777"
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34776"
+    },
+    {
+        "name": "Internationales Fechtturnier Nordheide 31 Buchholzer Wespenstich 2027",
+        "city": "Buchholz",
+        "country": "GER",
+        "venue": "-----------------------------------------",
+        "lat": 53.27595,
+        "lng": 12.64594,
+        "date": "Feb 13",
+        "year": "2027",
+        "weapon": [
+            "Foil"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U11",
+            "U13",
+            "U15",
+            "U20"
+        ],
+        "exactAddress": "Sprötzer Weg 33, 21244 Buchholz in der Nordheide. Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35088"
+    },
+    {
+        "name": "XVI. Lili-Marleen-Degen-Cup",
+        "city": "Munster",
+        "country": "GER",
+        "venue": null,
+        "lat": 52.98776,
+        "lng": 10.08599,
+        "date": "Feb 13",
+        "year": "2027",
+        "weapon": [
+            "Epee",
+            "Foil"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U9",
+            "U11",
+            "U13",
+            "U15",
+            "U17",
+            "U20",
+            "Veterans"
+        ],
+        "exactAddress": "Munster",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35103"
     },
     {
         "name": "32 Int. Achalm Cup of Reutlingen 2027",
@@ -1449,32 +1528,7 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/34862"
     },
     {
-        "name": "Internationales Fechtturnier Nordheide 31 Buchholzer Wespenstich 2027",
-        "city": "Buchholz",
-        "country": "GER",
-        "venue": "-----------------------------------------",
-        "lat": 53.27595,
-        "lng": 12.64594,
-        "date": "Feb 13",
-        "year": "2027",
-        "weapon": [
-            "Foil"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U11",
-            "U13",
-            "U15",
-            "U20"
-        ],
-        "exactAddress": "Sprötzer Weg 33, 21244 Buchholz in der Nordheide. Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35088"
-    },
-    {
-        "name": "2027 Youth Championships of Schleswig-Holstein",
+        "name": "2027 Open Championships of Schleswig-Holstein",
         "city": "Itzehoe",
         "country": "GER",
         "venue": "Sporthalle der Auguste-Viktoria-Schule",
@@ -1492,12 +1546,11 @@
             "Women"
         ],
         "ageGroup": [
-            "U11",
-            "U13",
+            "U15",
             "U17"
         ],
         "exactAddress": "Große Paaschburg 68, 25524 Itzehoe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34776"
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34777"
     },
     {
         "name": "EFC 65 White Bear of Berlin",
@@ -1520,61 +1573,6 @@
         ],
         "exactAddress": "Feb 6, 2027, 11:59 PM, 14053 Berlin Timezone of venue Europe",
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/34867"
-    },
-    {
-        "name": "XVI. Lili-Marleen-Degen-Cup",
-        "city": "Munster",
-        "country": "GER",
-        "venue": null,
-        "lat": 52.98776,
-        "lng": 10.08599,
-        "date": "Feb 13",
-        "year": "2027",
-        "weapon": [
-            "Epee",
-            "Foil"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U9",
-            "U11",
-            "U13",
-            "U15",
-            "U17",
-            "U20",
-            "Veterans"
-        ],
-        "exactAddress": "Munster",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35103"
-    },
-    {
-        "name": "Cup Osterburg",
-        "city": "Kraftsdorf",
-        "country": "GER",
-        "venue": "Turnhalle Harpersdorf/Kraftsdorf",
-        "lat": 50.87595,
-        "lng": 11.91804,
-        "date": "Feb 13",
-        "year": "2027",
-        "weapon": [
-            "Epee",
-            "Foil"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U9",
-            "U11",
-            "U13",
-            "U15"
-        ],
-        "exactAddress": "Harpersdorfer Straße 3, 07586 Kraftsdorf Thüringen Deutschland Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35601"
     },
     {
         "name": "8 Epee Marathon of Minden",
@@ -1678,33 +1676,6 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35378"
     },
     {
-        "name": "Ranglistenturnier Mecklenburg Vorpommern Cup Petermännchen - International Competition",
-        "city": "Schwerin",
-        "country": "GER",
-        "venue": "ESV Sporthalla",
-        "lat": 53.62883,
-        "lng": 11.4148,
-        "date": "Feb 20",
-        "year": "2027",
-        "weapon": [
-            "Foil"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U9",
-            "U11",
-            "U13",
-            "U15",
-            "U17",
-            "U20"
-        ],
-        "exactAddress": "Wettkampfhalle: Friesenstraße 29 a, 19059 Schwerin J",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35263"
-    },
-    {
         "name": "NRW-Q U13, U15, U17, U20 2027 Solinger Klinge",
         "city": "Solingen",
         "country": "GER",
@@ -1732,6 +1703,148 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35279"
     },
     {
+        "name": "DFB Qualifikationsturnier 2027 Deutschland Challenge",
+        "city": "Nuremberg",
+        "country": "GER",
+        "venue": "Uhlandhalle",
+        "lat": 49.45387,
+        "lng": 11.0773,
+        "date": "Feb 20",
+        "year": "2027",
+        "weapon": [
+            "Sabre"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U15"
+        ],
+        "exactAddress": "Uhlandstr. 46, 90408 Nürnberg Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34900"
+    },
+    {
+        "name": "Hessisches Ranglistenturnier 12 Lothar-Günther-Gedächtnisturnier",
+        "city": "Giessen",
+        "country": "GER",
+        "venue": "Sporthalle A der Herderschule",
+        "lat": 50.58621,
+        "lng": 8.67423,
+        "date": "Feb 20",
+        "year": "2027",
+        "weapon": [
+            "Epee",
+            "Foil",
+            "Sabre"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "Seniors"
+        ],
+        "exactAddress": "Gleiberger Weg 33, 35398 Gießen Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35730"
+    },
+    {
+        "name": "Championships of Berlin",
+        "city": "Berlin",
+        "country": "GER",
+        "venue": "Sportforum Berlin, Fechthalle",
+        "lat": 52.51739,
+        "lng": 13.39513,
+        "date": "Feb 20",
+        "year": "2027",
+        "weapon": [
+            "Epee",
+            "Foil",
+            "Sabre"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U17",
+            "U20"
+        ],
+        "exactAddress": "Weißenseer Weg 53, 13053 Berlin Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35401"
+    },
+    {
+        "name": "Level7 - Turnier 44 Friesen Tournament",
+        "city": "Bremen",
+        "country": "GER",
+        "venue": "Bremen 1860",
+        "lat": 53.07582,
+        "lng": 8.80716,
+        "date": "Feb 20",
+        "year": "2027",
+        "weapon": [
+            "Epee"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "Seniors"
+        ],
+        "exactAddress": "Baumschulenweg 6-10, 28213 Bremen Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34289"
+    },
+    {
+        "name": "Schanzer Night-Fencing",
+        "city": "Ingolstadt",
+        "country": "GER",
+        "venue": "Bezirkssportanlage Mitte \"MTV-Halle\"",
+        "lat": 48.76302,
+        "lng": 11.42504,
+        "date": "Feb 20",
+        "year": "2027",
+        "weapon": [
+            "Epee"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "Seniors"
+        ],
+        "exactAddress": "Von-der-Tann-Straße 1, 85049 Ingolstadt Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35370"
+    },
+    {
+        "name": "Ranglistenturnier Mecklenburg Vorpommern Cup Petermännchen - International Competition",
+        "city": "Schwerin",
+        "country": "GER",
+        "venue": "ESV Sporthalla",
+        "lat": 53.62883,
+        "lng": 11.4148,
+        "date": "Feb 20",
+        "year": "2027",
+        "weapon": [
+            "Foil"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U9",
+            "U11",
+            "U13",
+            "U15",
+            "U17",
+            "U20"
+        ],
+        "exactAddress": "Wettkampfhalle: Friesenstraße 29 a, 19059 Schwerin J",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35263"
+    },
+    {
         "name": "Schanzer-Fencing-Cup",
         "city": "Ingolstadt",
         "country": "GER",
@@ -1757,28 +1870,27 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35369"
     },
     {
-        "name": "Hessisches Ranglistenturnier 12 Lothar-Günther-Gedächtnisturnier",
-        "city": "Giessen",
+        "name": "2027 Championships of Niedersachsen",
+        "city": "Braunschweig",
         "country": "GER",
-        "venue": "Sporthalle A der Herderschule",
-        "lat": 50.58621,
-        "lng": 8.67423,
+        "venue": "Sporthalle der Grundschule Klint",
+        "lat": 52.26466,
+        "lng": 10.52361,
         "date": "Feb 20",
         "year": "2027",
         "weapon": [
-            "Epee",
-            "Foil",
-            "Sabre"
+            "Epee"
         ],
         "gender": [
             "Men",
             "Women"
         ],
         "ageGroup": [
+            "U20",
             "Seniors"
         ],
-        "exactAddress": "Gleiberger Weg 33, 35398 Gießen Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35730"
+        "exactAddress": "Klint 26, 38100 Braunschweig Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35754"
     },
     {
         "name": "Q-Turnier des Fechterbundes Schleswig-Holstein Elmshorn International",
@@ -1812,76 +1924,6 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/34775"
     },
     {
-        "name": "Championships of Berlin",
-        "city": "Berlin",
-        "country": "GER",
-        "venue": "Sportforum Berlin, Fechthalle",
-        "lat": 52.51739,
-        "lng": 13.39513,
-        "date": "Feb 20",
-        "year": "2027",
-        "weapon": [
-            "Epee",
-            "Foil",
-            "Sabre"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U17",
-            "U20"
-        ],
-        "exactAddress": "Weißenseer Weg 53, 13053 Berlin Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35401"
-    },
-    {
-        "name": "Team U20 2027 Championship of Nordrhein Westfalen",
-        "city": "Münster",
-        "country": "GER",
-        "venue": "Dreifach-Sporthalle TG Zentrum mit Harald-Eimermacher-Saal (1. OG, Treppe neben dem Eingang nutzen)",
-        "lat": 51.96251,
-        "lng": 7.62519,
-        "date": "Feb 20",
-        "year": "2027",
-        "weapon": [
-            "Foil"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U20"
-        ],
-        "exactAddress": "Lotharinger Str. 17, 48147 Münster Weitere Wettkampfstätte",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35383"
-    },
-    {
-        "name": "2027 Championships of Niedersachsen",
-        "city": "Braunschweig",
-        "country": "GER",
-        "venue": "Sporthalle der Grundschule Klint",
-        "lat": 52.26466,
-        "lng": 10.52361,
-        "date": "Feb 20",
-        "year": "2027",
-        "weapon": [
-            "Epee"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U20",
-            "Seniors"
-        ],
-        "exactAddress": "Klint 26, 38100 Braunschweig Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35754"
-    },
-    {
         "name": "Qualifikationsturnier des Bayerischen Fechterverbandes 2027 Trichter of Nürnberg",
         "city": "Nuremberg",
         "country": "GER",
@@ -1908,99 +1950,26 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35390"
     },
     {
-        "name": "Schanzer Night-Fencing",
-        "city": "Ingolstadt",
+        "name": "Team U20 2027 Championship of Nordrhein Westfalen",
+        "city": "Münster",
         "country": "GER",
-        "venue": "Bezirkssportanlage Mitte \"MTV-Halle\"",
-        "lat": 48.76302,
-        "lng": 11.42504,
+        "venue": "Dreifach-Sporthalle TG Zentrum mit Harald-Eimermacher-Saal (1. OG, Treppe neben dem Eingang nutzen)",
+        "lat": 51.96251,
+        "lng": 7.62519,
         "date": "Feb 20",
         "year": "2027",
         "weapon": [
-            "Epee"
+            "Foil"
         ],
         "gender": [
             "Men",
             "Women"
         ],
         "ageGroup": [
-            "Seniors"
-        ],
-        "exactAddress": "Von-der-Tann-Straße 1, 85049 Ingolstadt Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35370"
-    },
-    {
-        "name": "DFB Qualifikationsturnier 2027 Deutschland Challenge",
-        "city": "Nuremberg",
-        "country": "GER",
-        "venue": "Uhlandhalle",
-        "lat": 49.45387,
-        "lng": 11.0773,
-        "date": "Feb 20",
-        "year": "2027",
-        "weapon": [
-            "Sabre"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U15"
-        ],
-        "exactAddress": "Uhlandstr. 46, 90408 Nürnberg Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34900"
-    },
-    {
-        "name": "Level7 - Turnier 44 Friesen Tournament",
-        "city": "Bremen",
-        "country": "GER",
-        "venue": "Bremen 1860",
-        "lat": 53.07582,
-        "lng": 8.80716,
-        "date": "Feb 20",
-        "year": "2027",
-        "weapon": [
-            "Epee"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "Seniors"
-        ],
-        "exactAddress": "Baumschulenweg 6-10, 28213 Bremen Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34289"
-    },
-    {
-        "name": "BFV Qualifikationsturnier U13/U17 26 Kleeblatt of Fuerth 2027",
-        "city": "Fuerth",
-        "country": "GER",
-        "venue": null,
-        "lat": 49.48857,
-        "lng": 10.95872,
-        "date": "Feb 27",
-        "year": "2027",
-        "weapon": [
-            "Epee",
-            "Foil",
-            "Sabre"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U9",
-            "U11",
-            "U13",
-            "U15",
-            "U17",
             "U20"
         ],
-        "exactAddress": "Fuerth",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35752"
+        "exactAddress": "Lotharinger Str. 17, 48147 Münster Weitere Wettkampfstätte",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35383"
     },
     {
         "name": "DFB Qualifikationsturnier 18 Stefan-Haukler-Memoriam 2027",
@@ -2023,31 +1992,6 @@
         ],
         "exactAddress": "Martinseestr. 2, 63150 Heusenstamm",
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/34786"
-    },
-    {
-        "name": "U11-/U13-/U15/U17-Ranglistenturniere für Württemberg, Nordbaden, Südbaden 5. Erika-Salzmann-Kern-Cup and 23. Postmichel Tournament",
-        "city": "Esslingen",
-        "country": "GER",
-        "venue": "Sporthalle im Sportpark Weil",
-        "lat": 48.74276,
-        "lng": 9.30717,
-        "date": "Feb 27",
-        "year": "2027",
-        "weapon": [
-            "Foil"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U11",
-            "U13",
-            "U15",
-            "U17"
-        ],
-        "exactAddress": "Weilstr. 201, 73733 Esslingen-Weil Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35662"
     },
     {
         "name": "DFB Qualifikationsturnier Coat of Hamburg",
@@ -2074,56 +2018,29 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/34238"
     },
     {
-        "name": "Championships of Berlin",
-        "city": "Berlin",
+        "name": "U11-/U13-/U15/U17-Ranglistenturniere für Württemberg, Nordbaden, Südbaden 5. Erika-Salzmann-Kern-Cup and 23. Postmichel Tournament",
+        "city": "Esslingen",
         "country": "GER",
-        "venue": "Sportforum Berlin, Fechthalle",
-        "lat": 52.51739,
-        "lng": 13.39513,
+        "venue": "Sporthalle im Sportpark Weil",
+        "lat": 48.74276,
+        "lng": 9.30717,
         "date": "Feb 27",
         "year": "2027",
         "weapon": [
-            "Epee",
-            "Foil",
-            "Sabre"
+            "Foil"
         ],
         "gender": [
             "Men",
             "Women"
         ],
         "ageGroup": [
-            "U17",
-            "U20"
-        ],
-        "exactAddress": "Weißenseer Weg 53, 13053 Berlin Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35403"
-    },
-    {
-        "name": "NRW-Q U13, U15, U20 18 Crocodil of Kenten",
-        "city": "Kenten",
-        "country": "GER",
-        "venue": "Sporthalle am Gutenberg-Gymnasium",
-        "lat": 50.94975,
-        "lng": 6.65271,
-        "date": "Feb 27",
-        "year": "2027",
-        "weapon": [
-            "Sabre"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U9",
             "U11",
             "U13",
             "U15",
-            "U17",
-            "U20"
+            "U17"
         ],
-        "exactAddress": "Gutenbergstr. 2 - 6, 50126 Bergheim Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34810"
+        "exactAddress": "Weilstr. 201, 73733 Esslingen-Weil Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35662"
     },
     {
         "name": "38 Till-Eulenspiegel-Turnier",
@@ -2174,6 +2091,82 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35490"
     },
     {
+        "name": "BFV Qualifikationsturnier U13/U17 26 Kleeblatt of Fuerth 2027",
+        "city": "Fuerth",
+        "country": "GER",
+        "venue": null,
+        "lat": 49.48857,
+        "lng": 10.95872,
+        "date": "Feb 27",
+        "year": "2027",
+        "weapon": [
+            "Epee",
+            "Foil",
+            "Sabre"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U9",
+            "U11",
+            "U13",
+            "U15",
+            "U17",
+            "U20"
+        ],
+        "exactAddress": "Fuerth",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35752"
+    },
+    {
+        "name": "Championships of Berlin",
+        "city": "Berlin",
+        "country": "GER",
+        "venue": "Sportforum Berlin, Fechthalle",
+        "lat": 52.51739,
+        "lng": 13.39513,
+        "date": "Feb 27",
+        "year": "2027",
+        "weapon": [
+            "Epee",
+            "Foil",
+            "Sabre"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U17",
+            "U20"
+        ],
+        "exactAddress": "Weißenseer Weg 53, 13053 Berlin Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35403"
+    },
+    {
+        "name": "Senioren Team 2027 Championship of Nordrhein Westfalen",
+        "city": "Essen",
+        "country": "GER",
+        "venue": "ETUF Mehrzweckhalle am Baldeneysee",
+        "lat": 51.45822,
+        "lng": 7.01582,
+        "date": "Feb 27",
+        "year": "2027",
+        "weapon": [
+            "Foil"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "Seniors"
+        ],
+        "exactAddress": "Freiherr-vom-Stein-Str. 204A, 45133 Essen Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35382"
+    },
+    {
         "name": "NRW-Q U15, U20, Senioren Essener Hügel Cup 2027",
         "city": "Essen",
         "country": "GER",
@@ -2199,6 +2192,33 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35379"
     },
     {
+        "name": "NRW-Q U13, U15, U20 18 Crocodil of Kenten",
+        "city": "Kenten",
+        "country": "GER",
+        "venue": "Sporthalle am Gutenberg-Gymnasium",
+        "lat": 50.94975,
+        "lng": 6.65271,
+        "date": "Feb 27",
+        "year": "2027",
+        "weapon": [
+            "Sabre"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U9",
+            "U11",
+            "U13",
+            "U15",
+            "U17",
+            "U20"
+        ],
+        "exactAddress": "Gutenbergstr. 2 - 6, 50126 Bergheim Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34810"
+    },
+    {
         "name": "NRW Kids Challenge - Florett",
         "city": "Essen",
         "country": "GER",
@@ -2220,28 +2240,6 @@
         ],
         "exactAddress": "Freiherr-vom-Stein-Str. 204a, 45133 Essen Timezone of venue Europe",
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35604"
-    },
-    {
-        "name": "Senioren Team 2027 Championship of Nordrhein Westfalen",
-        "city": "Essen",
-        "country": "GER",
-        "venue": "ETUF Mehrzweckhalle am Baldeneysee",
-        "lat": 51.45822,
-        "lng": 7.01582,
-        "date": "Feb 27",
-        "year": "2027",
-        "weapon": [
-            "Foil"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "Seniors"
-        ],
-        "exactAddress": "Freiherr-vom-Stein-Str. 204A, 45133 Essen Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35382"
     },
     {
         "name": "2027 Championships of Brandenburg",
@@ -2271,33 +2269,6 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35338"
     },
     {
-        "name": "U17-Ranglistenturnier für Nordbaden, Südbaden und Württemberg 21 Korber Erdluitle",
-        "city": "Korb",
-        "country": "GER",
-        "venue": "Ballspielhalle",
-        "lat": 48.8429,
-        "lng": 9.3613,
-        "date": "Mar 6",
-        "year": "2027",
-        "weapon": [
-            "Foil"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U11",
-            "U13",
-            "U15",
-            "U17",
-            "U20",
-            "Seniors"
-        ],
-        "exactAddress": "Brucknerstraße 55, 71404 Korb Parkplätze",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35024"
-    },
-    {
         "name": "32 Internationaler König-Pokal 2027",
         "city": "Halle",
         "country": "GER",
@@ -2322,26 +2293,29 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35166"
     },
     {
-        "name": "DFB Qualifikationsturnier 2027 Allstar Deutschland Challenge",
-        "city": "Frankfurt",
+        "name": "17 Cup Emichburg 2027",
+        "city": "Bockenheim an der Weinstraße",
         "country": "GER",
-        "venue": "Fabriksporthalle",
-        "lat": 50.13273,
-        "lng": 8.74627,
+        "venue": "Contact",
+        "lat": 49.6064,
+        "lng": 8.18194,
         "date": "Mar 6",
         "year": "2027",
         "weapon": [
-            "Epee"
+            "Foil"
         ],
         "gender": [
             "Men",
             "Women"
         ],
         "ageGroup": [
+            "U9",
+            "U11",
+            "U13",
             "U15"
         ],
-        "exactAddress": "Wächtersbacher Str. 80, 60386 Frankfurt",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34791"
+        "exactAddress": "Dieter Storzum, Schiffergasse 2-4, 67278 Bockenheim an der Weinstraße E-Mail",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35252"
     },
     {
         "name": "NRW-Q U13, U15, U17, U20, Senioren 2 Hoch Hinaus Cup",
@@ -2372,29 +2346,26 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35342"
     },
     {
-        "name": "17 Cup Emichburg 2027",
-        "city": "Bockenheim an der Weinstraße",
+        "name": "DFB Qualifikationsturnier 2027 Allstar Deutschland Challenge",
+        "city": "Frankfurt",
         "country": "GER",
-        "venue": "Contact",
-        "lat": 49.6064,
-        "lng": 8.18194,
+        "venue": "Fabriksporthalle",
+        "lat": 50.13273,
+        "lng": 8.74627,
         "date": "Mar 6",
         "year": "2027",
         "weapon": [
-            "Foil"
+            "Epee"
         ],
         "gender": [
             "Men",
             "Women"
         ],
         "ageGroup": [
-            "U9",
-            "U11",
-            "U13",
             "U15"
         ],
-        "exactAddress": "Dieter Storzum, Schiffergasse 2-4, 67278 Bockenheim an der Weinstraße E-Mail",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35252"
+        "exactAddress": "Wächtersbacher Str. 80, 60386 Frankfurt",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34791"
     },
     {
         "name": "U17 Team 2027 Championships of Nordrhein-Westfalen",
@@ -2426,6 +2397,33 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35491"
     },
     {
+        "name": "U17-Ranglistenturnier für Nordbaden, Südbaden und Württemberg 21 Korber Erdluitle",
+        "city": "Korb",
+        "country": "GER",
+        "venue": "Ballspielhalle",
+        "lat": 48.8429,
+        "lng": 9.3613,
+        "date": "Mar 6",
+        "year": "2027",
+        "weapon": [
+            "Foil"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U11",
+            "U13",
+            "U15",
+            "U17",
+            "U20",
+            "Seniors"
+        ],
+        "exactAddress": "Brucknerstraße 55, 71404 Korb Parkplätze",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35024"
+    },
+    {
         "name": "DFB Qualifikationsturnier 28 International Bergstraßen Competition",
         "city": "Weinheim",
         "country": "GER",
@@ -2446,30 +2444,6 @@
         ],
         "exactAddress": "Breslauer Str. 60, 69469 Weinheim Timezone of venue Europe",
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/34898"
-    },
-    {
-        "name": "DFB Qualifikationsturnier 2027 International Veterans Championships of Hessen",
-        "city": "Kassel",
-        "country": "GER",
-        "venue": null,
-        "lat": 51.31578,
-        "lng": 9.49785,
-        "date": "Mar 13",
-        "year": "2027",
-        "weapon": [
-            "Epee",
-            "Foil",
-            "Sabre"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "Veterans"
-        ],
-        "exactAddress": "Kassel",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35305"
     },
     {
         "name": "NRW-Q U13, U20, Senioren 2027 Epee of Bonn",
@@ -2499,60 +2473,6 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35280"
     },
     {
-        "name": "Q-Turnier für den Fechtverband Niedersachsen Championships of Niedersachsen",
-        "city": "Osnabrueck",
-        "country": "GER",
-        "venue": "Sportzentrum des Osnabrücker SC",
-        "lat": 52.27196,
-        "lng": 8.04763,
-        "date": "Mar 13",
-        "year": "2027",
-        "weapon": [
-            "Epee"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U11",
-            "U13",
-            "U15",
-            "U17"
-        ],
-        "exactAddress": "Hiärm-Grupe-Straße 8, Eingang Ohnesorgestraße, 49080 Osnabrück Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35236"
-    },
-    {
-        "name": "2027 Championship of Nordrhein Westfalen",
-        "city": "Bonn",
-        "country": "GER",
-        "venue": null,
-        "lat": 50.73526,
-        "lng": 7.10246,
-        "date": "Mar 13",
-        "year": "2027",
-        "weapon": [
-            "Epee",
-            "Foil",
-            "Sabre"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U11",
-            "U13",
-            "U15",
-            "U17",
-            "U20",
-            "Seniors"
-        ],
-        "exactAddress": "Bonn",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35283"
-    },
-    {
         "name": "2027 XLII. Springtime Tournaments",
         "city": "Bad Segeberg",
         "country": "GER",
@@ -2576,6 +2496,31 @@
         ],
         "exactAddress": "Bad Segeberg",
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/34779"
+    },
+    {
+        "name": "Q-Turnier für den Fechtverband Niedersachsen Championships of Niedersachsen",
+        "city": "Osnabrueck",
+        "country": "GER",
+        "venue": "Sportzentrum des Osnabrücker SC",
+        "lat": 52.27196,
+        "lng": 8.04763,
+        "date": "Mar 13",
+        "year": "2027",
+        "weapon": [
+            "Epee"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U11",
+            "U13",
+            "U15",
+            "U17"
+        ],
+        "exactAddress": "Hiärm-Grupe-Straße 8, Eingang Ohnesorgestraße, 49080 Osnabrück Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35236"
     },
     {
         "name": "2027 Open Saarland Championships",
@@ -2633,6 +2578,59 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35656"
     },
     {
+        "name": "DFB Qualifikationsturnier 31 International Veterans Championships of Hessen 2027",
+        "city": "Kassel",
+        "country": "GER",
+        "venue": null,
+        "lat": 51.31578,
+        "lng": 9.49785,
+        "date": "Mar 13",
+        "year": "2027",
+        "weapon": [
+            "Epee",
+            "Foil",
+            "Sabre"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "Veterans"
+        ],
+        "exactAddress": "Kassel",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35305"
+    },
+    {
+        "name": "2027 Championship of Nordrhein Westfalen",
+        "city": "Bonn",
+        "country": "GER",
+        "venue": null,
+        "lat": 50.73526,
+        "lng": 7.10246,
+        "date": "Mar 13",
+        "year": "2027",
+        "weapon": [
+            "Epee",
+            "Foil",
+            "Sabre"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U11",
+            "U13",
+            "U15",
+            "U17",
+            "U20",
+            "Seniors"
+        ],
+        "exactAddress": "Bonn",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35283"
+    },
+    {
         "name": "2027 Bayerische Degen Meisterschaften",
         "city": "München",
         "country": "GER",
@@ -2661,6 +2659,29 @@
         ],
         "exactAddress": "München",
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35762"
+    },
+    {
+        "name": "DFB Qualifikationsturnier 2027 U15 Challenge 1",
+        "city": "Bonn",
+        "country": "GER",
+        "venue": null,
+        "lat": 50.73526,
+        "lng": 7.10246,
+        "date": "Mar 20",
+        "year": "2027",
+        "weapon": [
+            "Epee"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U13",
+            "U15"
+        ],
+        "exactAddress": "Bonn",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34788"
     },
     {
         "name": "30 OSC Frühlingsturnier",
@@ -2744,29 +2765,6 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35104"
     },
     {
-        "name": "DFB Qualifikationsturnier 2027 U15 Challenge 1",
-        "city": "Bonn",
-        "country": "GER",
-        "venue": null,
-        "lat": 50.73526,
-        "lng": 7.10246,
-        "date": "Mar 20",
-        "year": "2027",
-        "weapon": [
-            "Epee"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U13",
-            "U15"
-        ],
-        "exactAddress": "Bonn",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34788"
-    },
-    {
         "name": "DFB Qualifikationsturnier 2027 Deutschland Challenge",
         "city": "Künzelsau",
         "country": "GER",
@@ -2787,55 +2785,6 @@
         ],
         "exactAddress": "Lipfersberger Weg 1, 74653 Künzelsau Timezone of venue Europe",
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/34901"
-    },
-    {
-        "name": "2027 Championships of Baden-Nord - Württemberg",
-        "city": "Tauberbischofsheim",
-        "country": "GER",
-        "venue": "Außenstelle LLZ Florett",
-        "lat": 49.62297,
-        "lng": 9.66271,
-        "date": "Apr 3",
-        "year": "2027",
-        "weapon": [
-            "Foil"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U11",
-            "U13",
-            "U17",
-            "U20"
-        ],
-        "exactAddress": "Pestalozziallee 12, 97941 Tauberbischofsheim Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35366"
-    },
-    {
-        "name": "DFB Qualifikationsturnier 53 German Veterans Championships 2027",
-        "city": "Schwerin",
-        "country": "GER",
-        "venue": null,
-        "lat": 53.62883,
-        "lng": 11.4148,
-        "date": "Apr 3",
-        "year": "2027",
-        "weapon": [
-            "Epee",
-            "Foil",
-            "Sabre"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "Veterans"
-        ],
-        "exactAddress": "Schwerin",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35029"
     },
     {
         "name": "2027 Hamburg Youth Championships",
@@ -2888,6 +2837,30 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35109"
     },
     {
+        "name": "DFB Qualifikationsturnier 53 German Veterans Championships 2027",
+        "city": "Schwerin",
+        "country": "GER",
+        "venue": null,
+        "lat": 53.62883,
+        "lng": 11.4148,
+        "date": "Apr 3",
+        "year": "2027",
+        "weapon": [
+            "Epee",
+            "Foil",
+            "Sabre"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "Veterans"
+        ],
+        "exactAddress": "Schwerin",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35029"
+    },
+    {
         "name": "2027 Championships of Baden-Nord - Württemberg",
         "city": "Heidenheim",
         "country": "GER",
@@ -2910,6 +2883,31 @@
         ],
         "exactAddress": "Virchowstraße 28, 89518 Heidenheim Timezone of venue Europe",
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35363"
+    },
+    {
+        "name": "2027 Championships of Baden-Nord - Württemberg",
+        "city": "Tauberbischofsheim",
+        "country": "GER",
+        "venue": "Außenstelle LLZ Florett",
+        "lat": 49.62297,
+        "lng": 9.66271,
+        "date": "Apr 3",
+        "year": "2027",
+        "weapon": [
+            "Foil"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U11",
+            "U13",
+            "U17",
+            "U20"
+        ],
+        "exactAddress": "Pestalozziallee 12, 97941 Tauberbischofsheim Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35366"
     },
     {
         "name": "2027 Hamburg Open Youth Championships",
@@ -2967,6 +2965,59 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35110"
     },
     {
+        "name": "DFB Qualifikationsturnier 2027 Allstar Deutschland Challenge 4",
+        "city": "Waldkirch",
+        "country": "GER",
+        "venue": null,
+        "lat": 48.09394,
+        "lng": 7.96101,
+        "date": "Apr 10",
+        "year": "2027",
+        "weapon": [
+            "Epee"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U13",
+            "U15"
+        ],
+        "exactAddress": "Waldkirch",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34792"
+    },
+    {
+        "name": "2027 Late starter Tournament",
+        "city": "Landau",
+        "country": "GER",
+        "venue": null,
+        "lat": 49.19828,
+        "lng": 8.11234,
+        "date": "Apr 10",
+        "year": "2027",
+        "weapon": [
+            "Epee",
+            "Foil"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U9",
+            "U11",
+            "U13",
+            "U15",
+            "U17",
+            "U20",
+            "Seniors",
+            "Veterans"
+        ],
+        "exactAddress": "Landau",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34526"
+    },
+    {
         "name": "Internationales Fechtturnier Nordheide 43 Buchholzer Bienenstich 2027",
         "city": "Buchholz in der Nordheide",
         "country": "GER",
@@ -2994,29 +3045,6 @@
         ],
         "exactAddress": "Buchholz in der Nordheide",
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35089"
-    },
-    {
-        "name": "DFB Qualifikationsturnier 2027 Allstar Deutschland Challenge 4",
-        "city": "Waldkirch",
-        "country": "GER",
-        "venue": null,
-        "lat": 48.09394,
-        "lng": 7.96101,
-        "date": "Apr 10",
-        "year": "2027",
-        "weapon": [
-            "Epee"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U13",
-            "U15"
-        ],
-        "exactAddress": "Waldkirch",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34792"
     },
     {
         "name": "25 Tournament of the Airport 2027",
@@ -3071,36 +3099,6 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35090"
     },
     {
-        "name": "2027 Late starter Tournament",
-        "city": "Landau",
-        "country": "GER",
-        "venue": null,
-        "lat": 49.19828,
-        "lng": 8.11234,
-        "date": "Apr 10",
-        "year": "2027",
-        "weapon": [
-            "Epee",
-            "Foil"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U9",
-            "U11",
-            "U13",
-            "U15",
-            "U17",
-            "U20",
-            "Seniors",
-            "Veterans"
-        ],
-        "exactAddress": "Landau",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34526"
-    },
-    {
         "name": "Ranglistenturnier des SWFV 2027 Saumagen Cup",
         "city": "Landau",
         "country": "GER",
@@ -3123,16 +3121,16 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/34525"
     },
     {
-        "name": "Steglitz Fencingstars",
-        "city": "Berlin",
+        "name": "2027 Open Central European Championships",
+        "city": "Bautzen",
         "country": "GER",
-        "venue": null,
-        "lat": 52.51739,
-        "lng": 13.39513,
+        "venue": "Mehrzweckhalle Am Schützenplatz",
+        "lat": 51.18091,
+        "lng": 14.4276,
         "date": "Apr 17",
         "year": "2027",
         "weapon": [
-            "Foil"
+            "Epee"
         ],
         "gender": [
             "Men",
@@ -3142,39 +3140,11 @@
             "U9",
             "U11",
             "U13",
-            "U15"
-        ],
-        "exactAddress": "Berlin",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35258"
-    },
-    {
-        "name": "2027 Championship of Nordrhein Westfalen",
-        "city": "Solingen",
-        "country": "GER",
-        "venue": null,
-        "lat": 51.17216,
-        "lng": 7.08459,
-        "date": "Apr 17",
-        "year": "2027",
-        "weapon": [
-            "Epee",
-            "Foil",
-            "Sabre"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U11",
-            "U13",
             "U15",
-            "U17",
-            "U20",
-            "Seniors"
+            "U17"
         ],
-        "exactAddress": "Solingen",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35281"
+        "exactAddress": "Am Schützenplatz 3, 02625 Bautzen Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35441"
     },
     {
         "name": "2027 Open Championships of East Saxonia",
@@ -3263,6 +3233,87 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35380"
     },
     {
+        "name": "Qualifikationsturnier für Niedersachsen und Hamburg Winsener Luhe Tournament",
+        "city": "Winsen Luhe",
+        "country": "GER",
+        "venue": null,
+        "lat": 53.36365,
+        "lng": 10.20592,
+        "date": "Apr 17",
+        "year": "2027",
+        "weapon": [
+            "Foil"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U11",
+            "U13",
+            "U15",
+            "U17",
+            "U20",
+            "Seniors"
+        ],
+        "exactAddress": "Winsen Luhe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34499"
+    },
+    {
+        "name": "Steglitz Fencingstars",
+        "city": "Berlin",
+        "country": "GER",
+        "venue": null,
+        "lat": 52.51739,
+        "lng": 13.39513,
+        "date": "Apr 17",
+        "year": "2027",
+        "weapon": [
+            "Foil"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U9",
+            "U11",
+            "U13",
+            "U15"
+        ],
+        "exactAddress": "Berlin",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35258"
+    },
+    {
+        "name": "2027 Championship of Nordrhein Westfalen",
+        "city": "Solingen",
+        "country": "GER",
+        "venue": null,
+        "lat": 51.17216,
+        "lng": 7.08459,
+        "date": "Apr 17",
+        "year": "2027",
+        "weapon": [
+            "Epee",
+            "Foil",
+            "Sabre"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U11",
+            "U13",
+            "U15",
+            "U17",
+            "U20",
+            "Seniors"
+        ],
+        "exactAddress": "Solingen",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35281"
+    },
+    {
         "name": "Championships of Mainz",
         "city": "Mainz-Gonsenheim",
         "country": "GER",
@@ -3318,59 +3369,6 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35648"
     },
     {
-        "name": "2027 Open Central European Championships",
-        "city": "Bautzen",
-        "country": "GER",
-        "venue": "Mehrzweckhalle Am Schützenplatz",
-        "lat": 51.18091,
-        "lng": 14.4276,
-        "date": "Apr 17",
-        "year": "2027",
-        "weapon": [
-            "Epee"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U9",
-            "U11",
-            "U13",
-            "U15",
-            "U17"
-        ],
-        "exactAddress": "Am Schützenplatz 3, 02625 Bautzen Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35441"
-    },
-    {
-        "name": "Qualifikationsturnier für Niedersachsen und Hamburg Winsener Luhe Tournament",
-        "city": "Winsen Luhe",
-        "country": "GER",
-        "venue": null,
-        "lat": 53.36365,
-        "lng": 10.20592,
-        "date": "Apr 17",
-        "year": "2027",
-        "weapon": [
-            "Foil"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U11",
-            "U13",
-            "U15",
-            "U17",
-            "U20",
-            "Seniors"
-        ],
-        "exactAddress": "Winsen Luhe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34499"
-    },
-    {
         "name": "Open State Team Championship of Bremen",
         "city": "Bremen-Nord",
         "country": "GER",
@@ -3401,6 +3399,29 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35563"
     },
     {
+        "name": "6 Epee Day of Homburg",
+        "city": "Homburg",
+        "country": "GER",
+        "venue": null,
+        "lat": 49.31817,
+        "lng": 7.33403,
+        "date": "Apr 24",
+        "year": "2027",
+        "weapon": [
+            "Epee",
+            "Foil"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "Seniors"
+        ],
+        "exactAddress": "Homburg",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35100"
+    },
+    {
         "name": "25 Hänsel-und-Gretel-Turnier",
         "city": "Berlin",
         "country": "GER",
@@ -3422,6 +3443,181 @@
         ],
         "exactAddress": "Forckenbeckstr. 37, 14199 Berlin Timezone of venue Europe",
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35711"
+    },
+    {
+        "name": "2027 German Championships",
+        "city": "Moers",
+        "country": "GER",
+        "venue": null,
+        "lat": 51.45128,
+        "lng": 6.62843,
+        "date": "Apr 24",
+        "year": "2027",
+        "weapon": [
+            "Epee",
+            "Foil",
+            "Sabre"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U13",
+            "U15",
+            "U17",
+            "U20",
+            "Seniors"
+        ],
+        "exactAddress": "Moers",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34841"
+    },
+    {
+        "name": "NRW-Q U13, U17 49 Youth Cup of Dormagen",
+        "city": "Dormagen",
+        "country": "GER",
+        "venue": null,
+        "lat": 51.09344,
+        "lng": 6.84162,
+        "date": "Apr 24",
+        "year": "2027",
+        "weapon": [
+            "Sabre"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U9",
+            "U11",
+            "U13",
+            "U15",
+            "U17",
+            "U20"
+        ],
+        "exactAddress": "Dormagen",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35093"
+    },
+    {
+        "name": "2027 Säbelmeeting",
+        "city": "Berlin",
+        "country": "GER",
+        "venue": null,
+        "lat": 52.51739,
+        "lng": 13.39513,
+        "date": "Apr 24",
+        "year": "2027",
+        "weapon": [
+            "Sabre"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "Seniors"
+        ],
+        "exactAddress": "Berlin",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35710"
+    },
+    {
+        "name": "Offene LEM Veteranen",
+        "city": "Homburg/ Saarland",
+        "country": "GER",
+        "venue": null,
+        "lat": 49.32146,
+        "lng": 7.3409,
+        "date": "Apr 24",
+        "year": "2027",
+        "weapon": [
+            "Epee"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "Veterans"
+        ],
+        "exactAddress": "Homburg/ Saarland",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35098"
+    },
+    {
+        "name": "DFB Qualifikationsturnier 2027 Deutschland Challenge",
+        "city": "Dormagen",
+        "country": "GER",
+        "venue": null,
+        "lat": 51.09344,
+        "lng": 6.84162,
+        "date": "Apr 24",
+        "year": "2027",
+        "weapon": [
+            "Sabre"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U9",
+            "U11",
+            "U13",
+            "U15",
+            "U17",
+            "U20"
+        ],
+        "exactAddress": "Dormagen",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34899"
+    },
+    {
+        "name": "LFVQ 5 Smile Best Cup",
+        "city": "Homburg",
+        "country": "GER",
+        "venue": null,
+        "lat": 49.31817,
+        "lng": 7.33403,
+        "date": "Apr 24",
+        "year": "2027",
+        "weapon": [
+            "Epee",
+            "Foil"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U9",
+            "U11",
+            "U13",
+            "U15",
+            "U17"
+        ],
+        "exactAddress": "Homburg",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35099"
+    },
+    {
+        "name": "DFB Qualifikationsturnier 2026 Epee Cup of Leverkusen",
+        "city": "Leverkusen",
+        "country": "GER",
+        "venue": null,
+        "lat": 51.03247,
+        "lng": 6.98812,
+        "date": "Apr 24",
+        "year": "2027",
+        "weapon": [
+            "Epee"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "Seniors"
+        ],
+        "exactAddress": "Leverkusen",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34868"
     },
     {
         "name": "Sportpark Classics – Classic Pentathlon",
@@ -3453,210 +3649,12 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/34663"
     },
     {
-        "name": "NRW-Q U13, U17 49 Youth Cup of Dormagen",
-        "city": "Dormagen",
-        "country": "GER",
-        "venue": null,
-        "lat": 51.09344,
-        "lng": 6.84162,
-        "date": "Apr 24",
-        "year": "2027",
-        "weapon": [
-            "Sabre"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U9",
-            "U11",
-            "U13",
-            "U15",
-            "U17",
-            "U20"
-        ],
-        "exactAddress": "Dormagen",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35093"
-    },
-    {
-        "name": "6 Epee Day of Homburg",
-        "city": "Homburg",
-        "country": "GER",
-        "venue": null,
-        "lat": 49.31817,
-        "lng": 7.33403,
-        "date": "Apr 24",
-        "year": "2027",
-        "weapon": [
-            "Epee",
-            "Foil"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "Seniors"
-        ],
-        "exactAddress": "Homburg",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35100"
-    },
-    {
-        "name": "2027 German Championships",
-        "city": "Moers",
-        "country": "GER",
-        "venue": null,
-        "lat": 51.45128,
-        "lng": 6.62843,
-        "date": "Apr 24",
-        "year": "2027",
-        "weapon": [
-            "Epee",
-            "Foil",
-            "Sabre"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U13",
-            "U15",
-            "U17",
-            "U20",
-            "Seniors"
-        ],
-        "exactAddress": "Moers",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34841"
-    },
-    {
-        "name": "Offene LEM Veteranen",
-        "city": "Homburg/ Saarland",
-        "country": "GER",
-        "venue": null,
-        "lat": 49.32146,
-        "lng": 7.3409,
-        "date": "Apr 24",
-        "year": "2027",
-        "weapon": [
-            "Epee"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "Veterans"
-        ],
-        "exactAddress": "Homburg/ Saarland",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35098"
-    },
-    {
-        "name": "LFVQ 5 Smile Best Cup",
-        "city": "Homburg",
-        "country": "GER",
-        "venue": null,
-        "lat": 49.31817,
-        "lng": 7.33403,
-        "date": "Apr 24",
-        "year": "2027",
-        "weapon": [
-            "Epee",
-            "Foil"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U9",
-            "U11",
-            "U13",
-            "U15",
-            "U17"
-        ],
-        "exactAddress": "Homburg",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35099"
-    },
-    {
-        "name": "DFB Qualifikationsturnier 2027 Deutschland Challenge",
-        "city": "Dormagen",
-        "country": "GER",
-        "venue": null,
-        "lat": 51.09344,
-        "lng": 6.84162,
-        "date": "Apr 24",
-        "year": "2027",
-        "weapon": [
-            "Sabre"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U9",
-            "U11",
-            "U13",
-            "U15",
-            "U17",
-            "U20"
-        ],
-        "exactAddress": "Dormagen",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34899"
-    },
-    {
-        "name": "2027 Säbelmeeting",
-        "city": "Berlin",
-        "country": "GER",
-        "venue": null,
-        "lat": 52.51739,
-        "lng": 13.39513,
-        "date": "Apr 24",
-        "year": "2027",
-        "weapon": [
-            "Sabre"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "Seniors"
-        ],
-        "exactAddress": "Berlin",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35710"
-    },
-    {
-        "name": "DFB Qualifikationsturnier 2026 Epee Cup of Leverkusen",
+        "name": "NRW-Q U13 NRW U13 Qu Turnier",
         "city": "Leverkusen",
         "country": "GER",
         "venue": null,
         "lat": 51.03247,
         "lng": 6.98812,
-        "date": "Apr 24",
-        "year": "2027",
-        "weapon": [
-            "Epee"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "Seniors"
-        ],
-        "exactAddress": "Leverkusen",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34868"
-    },
-    {
-        "name": "2 Allgäu Cup",
-        "city": "Kaufbeuren",
-        "country": "GER",
-        "venue": null,
-        "lat": 47.88038,
-        "lng": 10.62225,
         "date": "Apr 25",
         "year": "2027",
         "weapon": [
@@ -3667,14 +3665,10 @@
             "Women"
         ],
         "ageGroup": [
-            "U9",
-            "U11",
-            "U13",
-            "U15",
-            "Seniors"
+            "U13"
         ],
-        "exactAddress": "Kaufbeuren",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35172"
+        "exactAddress": "Leverkusen",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35331"
     },
     {
         "name": "3 Kaiser Max Turnier",
@@ -3701,6 +3695,32 @@
         ],
         "exactAddress": "Kaufbeuren",
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35173"
+    },
+    {
+        "name": "2 Allgäu Cup",
+        "city": "Kaufbeuren",
+        "country": "GER",
+        "venue": null,
+        "lat": 47.88038,
+        "lng": 10.62225,
+        "date": "Apr 25",
+        "year": "2027",
+        "weapon": [
+            "Epee"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U9",
+            "U11",
+            "U13",
+            "U15",
+            "Seniors"
+        ],
+        "exactAddress": "Kaufbeuren",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35172"
     },
     {
         "name": "2027 Championship of Nordrhein Westfalen",
@@ -3732,28 +3752,6 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35284"
     },
     {
-        "name": "NRW-Q U13 NRW U13 Qu Turnier",
-        "city": "Leverkusen",
-        "country": "GER",
-        "venue": null,
-        "lat": 51.03247,
-        "lng": 6.98812,
-        "date": "Apr 25",
-        "year": "2027",
-        "weapon": [
-            "Epee"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U13"
-        ],
-        "exactAddress": "Leverkusen",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35331"
-    },
-    {
         "name": "Open North German Championships 2027 - Classic Pentathlon",
         "city": "Braunschweig",
         "country": "GER",
@@ -3781,34 +3779,6 @@
         ],
         "exactAddress": "Kai-Uwe Hickl, Fuhrenkamp 31, 29633 Munster E-Mail",
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35032"
-    },
-    {
-        "name": "2027 German Championships",
-        "city": "Bielefeld",
-        "country": "GER",
-        "venue": null,
-        "lat": 52.0191,
-        "lng": 8.53101,
-        "date": "May 8",
-        "year": "2027",
-        "weapon": [
-            "Epee",
-            "Foil",
-            "Sabre"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "U13",
-            "U15",
-            "U17",
-            "U20",
-            "Seniors"
-        ],
-        "exactAddress": "Bielefeld",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34842"
     },
     {
         "name": "Sanssouci Cup",
@@ -3893,35 +3863,13 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/34896"
     },
     {
-        "name": "Marathon of Epee",
-        "city": "Saalfeld",
+        "name": "2027 German Championships",
+        "city": "Bielefeld",
         "country": "GER",
         "venue": null,
-        "lat": 50.64791,
-        "lng": 11.361,
-        "date": "May 22",
-        "year": "2027",
-        "weapon": [
-            "Epee"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "Seniors"
-        ],
-        "exactAddress": "Saalfeld",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34507"
-    },
-    {
-        "name": "Open Championships of Saxony-Anhalt",
-        "city": "Merseburg",
-        "country": "GER",
-        "venue": null,
-        "lat": 51.35644,
-        "lng": 11.99615,
-        "date": "May 22",
+        "lat": 52.0191,
+        "lng": 8.53101,
+        "date": "May 8",
         "year": "2027",
         "weapon": [
             "Epee",
@@ -3933,17 +3881,14 @@
             "Women"
         ],
         "ageGroup": [
-            "U9",
-            "U11",
             "U13",
             "U15",
             "U17",
             "U20",
-            "Seniors",
-            "Veterans"
+            "Seniors"
         ],
-        "exactAddress": "Merseburg",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35165"
+        "exactAddress": "Bielefeld",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34842"
     },
     {
         "name": "2027 German Championships",
@@ -3999,16 +3944,18 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/34843"
     },
     {
-        "name": "Salve-Cup",
-        "city": "Weimar",
+        "name": "Open Championships of Saxony-Anhalt",
+        "city": "Merseburg",
         "country": "GER",
-        "venue": "Ansbach-Sporthalle",
-        "lat": 50.97933,
-        "lng": 11.32979,
-        "date": "May 29",
+        "venue": null,
+        "lat": 51.35644,
+        "lng": 11.99615,
+        "date": "May 22",
         "year": "2027",
         "weapon": [
-            "Foil"
+            "Epee",
+            "Foil",
+            "Sabre"
         ],
         "gender": [
             "Men",
@@ -4018,10 +3965,36 @@
             "U9",
             "U11",
             "U13",
-            "U15"
+            "U15",
+            "U17",
+            "U20",
+            "Seniors",
+            "Veterans"
         ],
-        "exactAddress": "Florian-Geyer-Straße 77, 99427 Weimar Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35040"
+        "exactAddress": "Merseburg",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35165"
+    },
+    {
+        "name": "Marathon of Epee",
+        "city": "Saalfeld",
+        "country": "GER",
+        "venue": null,
+        "lat": 50.64791,
+        "lng": 11.361,
+        "date": "May 22",
+        "year": "2027",
+        "weapon": [
+            "Epee"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "Seniors"
+        ],
+        "exactAddress": "Saalfeld",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/34507"
     },
     {
         "name": "U17-Senior 2027 Championships of Thuringia",
@@ -4055,6 +4028,55 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35301"
     },
     {
+        "name": "Salve-Cup",
+        "city": "Weimar",
+        "country": "GER",
+        "venue": "Ansbach-Sporthalle",
+        "lat": 50.97933,
+        "lng": 11.32979,
+        "date": "May 29",
+        "year": "2027",
+        "weapon": [
+            "Foil"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U9",
+            "U11",
+            "U13",
+            "U15"
+        ],
+        "exactAddress": "Florian-Geyer-Straße 77, 99427 Weimar Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35040"
+    },
+    {
+        "name": "2027 Cup of Thuringia Finale",
+        "city": "Erfurt",
+        "country": "GER",
+        "venue": null,
+        "lat": 50.9778,
+        "lng": 11.02874,
+        "date": "Jun 5",
+        "year": "2027",
+        "weapon": [
+            "Epee",
+            "Foil",
+            "Sabre"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "Seniors"
+        ],
+        "exactAddress": "Erfurt",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35190"
+    },
+    {
         "name": "Championships of Berlin",
         "city": "Berlin",
         "country": "GER",
@@ -4082,53 +4104,6 @@
         ],
         "exactAddress": "Berlin",
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35404"
-    },
-    {
-        "name": "2027 Cup of Thuringia Finale",
-        "city": "Erfurt",
-        "country": "GER",
-        "venue": null,
-        "lat": 50.9778,
-        "lng": 11.02874,
-        "date": "Jun 5",
-        "year": "2027",
-        "weapon": [
-            "Epee",
-            "Foil",
-            "Sabre"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "Seniors"
-        ],
-        "exactAddress": "Erfurt",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35190"
-    },
-    {
-        "name": "3rd Hammaburg-Tournament 2027",
-        "city": "Hamburg",
-        "country": "GER",
-        "venue": "Sporthalle der Stadtteilschule Horn",
-        "lat": 53.55017,
-        "lng": 10.00132,
-        "date": "Jun 6",
-        "year": "2027",
-        "weapon": [
-            "Epee",
-            "Foil"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "Seniors"
-        ],
-        "exactAddress": "Horner Weg 89, 22111 Hamburg Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35758"
     },
     {
         "name": "2027 Championships of Thüringen",
@@ -4162,13 +4137,13 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35191"
     },
     {
-        "name": "Ingolstädter Fechtpanther",
-        "city": "Ingolstadt",
+        "name": "3rd Hammaburg-Tournament 2027",
+        "city": "Hamburg",
         "country": "GER",
-        "venue": "Bezirkssportanlage Mitte Ingolstadt",
-        "lat": 48.76302,
-        "lng": 11.42504,
-        "date": "Jun 12",
+        "venue": "Sporthalle der Stadtteilschule Horn",
+        "lat": 53.55017,
+        "lng": 10.00132,
+        "date": "Jun 6",
         "year": "2027",
         "weapon": [
             "Epee",
@@ -4179,14 +4154,10 @@
             "Women"
         ],
         "ageGroup": [
-            "U13",
-            "U15",
-            "U17",
-            "U20",
             "Seniors"
         ],
-        "exactAddress": "Von-der-Tann-Straße 1, 85049 Ingolstadt Timezone of venue Europe",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35371"
+        "exactAddress": "Horner Weg 89, 22111 Hamburg Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35758"
     },
     {
         "name": "2027 German Championships",
@@ -4215,6 +4186,33 @@
         ],
         "exactAddress": "Düren",
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/34840"
+    },
+    {
+        "name": "Ingolstädter Fechtpanther",
+        "city": "Ingolstadt",
+        "country": "GER",
+        "venue": "Bezirkssportanlage Mitte Ingolstadt",
+        "lat": 48.76302,
+        "lng": 11.42504,
+        "date": "Jun 12",
+        "year": "2027",
+        "weapon": [
+            "Epee",
+            "Foil"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "U13",
+            "U15",
+            "U17",
+            "U20",
+            "Seniors"
+        ],
+        "exactAddress": "Von-der-Tann-Straße 1, 85049 Ingolstadt Timezone of venue Europe",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35371"
     },
     {
         "name": "2027 Chamionship of Brandenburg",
@@ -4317,7 +4315,7 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35282"
     },
     {
-        "name": "39 Korber Cup",
+        "name": "39 Korber Mini-Cup",
         "city": "Korb",
         "country": "GER",
         "venue": "Ballspielhalle",
@@ -4333,34 +4331,10 @@
             "Women"
         ],
         "ageGroup": [
-            "U13",
-            "U15"
+            "U11"
         ],
         "exactAddress": "Brucknerstraße 55, 71404 Korb Parkplätze",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35025"
-    },
-    {
-        "name": "37 Korber Sie+Er-Turnier",
-        "city": "Korb",
-        "country": "GER",
-        "venue": "Ballspielhalle",
-        "lat": 48.8429,
-        "lng": 9.3613,
-        "date": "Jul 17",
-        "year": "2027",
-        "weapon": [
-            "Epee",
-            "Foil"
-        ],
-        "gender": [
-            "Men",
-            "Women"
-        ],
-        "ageGroup": [
-            "Seniors"
-        ],
-        "exactAddress": "Brucknerstraße 55, 71404 Korb Parkplätze",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35027"
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35026"
     },
     {
         "name": "2027 Int. Championships of Upper Bavaria",
@@ -4393,7 +4367,30 @@
         "pdfLink": "https://fencing.ophardt.online/en/widget/event/35481"
     },
     {
-        "name": "39 Korber Mini-Cup",
+        "name": "37 Korber Sie+Er-Turnier",
+        "city": "Korb",
+        "country": "GER",
+        "venue": "Ballspielhalle",
+        "lat": 48.8429,
+        "lng": 9.3613,
+        "date": "Jul 17",
+        "year": "2027",
+        "weapon": [
+            "Epee",
+            "Foil"
+        ],
+        "gender": [
+            "Men",
+            "Women"
+        ],
+        "ageGroup": [
+            "Seniors"
+        ],
+        "exactAddress": "Brucknerstraße 55, 71404 Korb Parkplätze",
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35027"
+    },
+    {
+        "name": "39 Korber Cup",
         "city": "Korb",
         "country": "GER",
         "venue": "Ballspielhalle",
@@ -4409,10 +4406,11 @@
             "Women"
         ],
         "ageGroup": [
-            "U11"
+            "U13",
+            "U15"
         ],
         "exactAddress": "Brucknerstraße 55, 71404 Korb Parkplätze",
-        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35026"
+        "pdfLink": "https://fencing.ophardt.online/en/widget/event/35025"
     },
     {
         "name": "29 Donau-Iller-Cup 2027",
